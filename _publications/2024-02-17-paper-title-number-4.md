@@ -1,7 +1,7 @@
 ---
-title: "The Political Economy of Industrialization (Job market paper)"
+title: "The Political Economy of Industrialization"
 collection: publications
-category: wpapers
+category: jmp
 permalink: /publication/2024-02-17-paper-title-number-4
 excerpt: ''
 date: 01-01-2025
